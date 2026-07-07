@@ -1,4 +1,4 @@
-Troy Large
+#Troy Large
 
 Python developer — autonomous systems & automation. I design, build, and operate production systems solo: my current system has run unattended on Linux for over 12 months.
 
